@@ -4,31 +4,33 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#f7f5ef" />
-  <meta name="description" content="Pradyun Srivastava is a Computer Engineering student at the University of Alberta exploring full-stack software, AI-enabled applications, and embedded systems." />
-  <title>Pradyun Srivastava — Computer Engineering</title>
+  <meta name="description" content="Pradyun Srivastava is a Computer Engineering student at the University of Alberta building full-stack software, interactive circuit simulation tools, and embedded power systems." />
+  <title>Pradyun Srivastava — Software & Computer Engineering</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pradyun Srivastava — Software & Computer Engineering" />
+  <meta property="og:description" content="Full-stack software, 3D circuit simulation, and embedded power systems." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23273f55'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Georgia' font-size='14' fill='white'%3EPS%3C/text%3E%3C/svg%3E" />
   <style>
     :root {
       --paper: #f7f5ef;
       --surface: #fffefa;
       --ink: #202c37;
       --muted: #5e6872;
-      --quiet: #818982;
+      --quiet: #656d66;
       --line: #dcded6;
-      --rust: #bd5538;
-      --rust-pale: #f3e1d8;
-      --sage: #e4e9df;
+      --rust: #b04c31;
       --blue: #273f55;
-      --blue-pale: #dce6eb;
       --max: 1080px;
+      --serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 86px; }
-    body { margin: 0; color: var(--ink); background: var(--paper); font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.68; }
+    body { margin: 0; color: var(--ink); background: var(--paper); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.68; }
     a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
     a:hover { color: var(--rust); }
     a:focus-visible { outline: 3px solid var(--rust); outline-offset: 4px; border-radius: 3px; }
     .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
-    .site-header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(220,222,214,.9); background: rgba(247,245,239,.93); backdrop-filter: blur(12px); }
+    .site-header { position: sticky; top: 0; z-index: 20; border-bottom: 1px solid rgba(220,222,214,.9); background: rgba(247,245,239,.93); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
     .nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
     .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-size: .93rem; font-weight: 760; letter-spacing: -.025em; white-space: nowrap; }
     .brand-mark { display: grid; place-items: center; width: 31px; height: 31px; border: 1.5px solid var(--ink); border-radius: 50%; font-family: Georgia, serif; font-size: .87rem; font-weight: 700; }
@@ -38,12 +40,12 @@
     .nav-links .resume-nav { color: var(--surface); background: var(--blue); padding: 8px 14px; border-radius: 5px; }
     .nav-links .resume-nav:hover { color: white; background: var(--rust); }
     main { overflow: clip; }
-    .hero { position: relative; padding: 78px 0 74px; }
+    .hero { position: relative; padding: 78px 0 74px; border-top: 0; }
     .hero:before { content: ""; position: absolute; top: 18px; right: max(8px, calc((100vw - var(--max))/2 - 70px)); width: 170px; height: 170px; opacity: .33; border: 1px solid #c6cbbf; border-radius: 50%; box-shadow: 0 0 0 18px transparent, 0 0 0 19px #d8d9cf, 0 0 0 39px transparent, 0 0 0 40px #d8d9cf; pointer-events: none; }
     .hero-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(310px, .85fr); gap: 52px; align-items: center; }
     .eyebrow, .section-label { margin: 0 0 13px; color: var(--rust); font-size: .73rem; font-weight: 800; text-transform: uppercase; letter-spacing: .15em; }
     h1, h2, h3, p { margin-top: 0; }
-    h1 { max-width: 650px; margin-bottom: 0; font: 700 clamp(3.4rem, 7vw, 5.9rem)/.98 Georgia, "Iowan Old Style", "Palatino Linotype", serif; letter-spacing: -.065em; }
+    h1 { max-width: 650px; margin-bottom: 0; font: 700 clamp(3.4rem, 7vw, 5.9rem)/.98 var(--serif); letter-spacing: -.065em; }
     h1 .surname { display: block; color: var(--rust); }
     .role-line { margin: 22px 0 15px; color: var(--blue); font-size: 1.04rem; font-weight: 700; letter-spacing: -.012em; }
     .intro { max-width: 625px; margin: 0; color: #4e5a65; font-size: 1.05rem; line-height: 1.86; }
@@ -59,14 +61,14 @@
     .art-note strong { color: var(--ink); font-weight: 750; }
     section { padding: 61px 0; border-top: 1px solid var(--line); }
     .section-head { display: flex; justify-content: space-between; align-items: end; gap: 32px; margin-bottom: 30px; }
-    h2 { max-width: 590px; margin-bottom: 0; font: 700 clamp(2rem, 4.5vw, 3rem)/1.08 Georgia, "Iowan Old Style", "Palatino Linotype", serif; letter-spacing: -.045em; }
+    h2 { max-width: 590px; margin-bottom: 0; font: 700 clamp(2rem, 4.5vw, 3rem)/1.08 var(--serif); letter-spacing: -.045em; }
     .section-intro { max-width: 420px; margin: 0; color: var(--muted); font-size: .93rem; }
     .work-list { border-top: 1px solid var(--line); }
     .work-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, .86fr); gap: 38px; padding: 36px 0; border-bottom: 1px solid var(--line); align-items: center; }
     .work-card:nth-child(even) .work-visual { order: -1; }
     .work-num { color: var(--rust); font: 700 .8rem/1.4 Georgia, serif; letter-spacing: .08em; }
     .work-title-row { display: flex; align-items: baseline; gap: 13px; margin: 7px 0 5px; flex-wrap: wrap; }
-    .work-title-row h3 { margin: 0; font: 700 clamp(1.45rem, 3vw, 1.9rem)/1.2 Georgia, "Iowan Old Style", serif; letter-spacing: -.035em; }
+    .work-title-row h3 { margin: 0; font: 700 clamp(1.45rem, 3vw, 1.9rem)/1.2 var(--serif); letter-spacing: -.035em; }
     .work-meta { color: var(--quiet); font-size: .79rem; }
     .work-card p { margin: 13px 0 0; color: #515d67; font-size: .94rem; }
     .work-card p strong { color: var(--ink); }
@@ -78,17 +80,21 @@
     .work-links a:hover { color: var(--blue); border-color: var(--blue); }
     .work-visual { position: relative; min-width: 0; min-height: 250px; display: grid; place-items: center; overflow: hidden; border: 1px solid #e0e1d8; border-radius: 7px; background: #ecefe7; }
     .work-visual.apex { background: linear-gradient(140deg,#e9e9df 0%,#dce6df 100%); }
-    .work-visual.portal { background: #eeebe3; }
+    .work-visual.circuit { background: linear-gradient(145deg,#edf0e8 0%,#dfe8e2 100%); }
+    .work-visual.intersection { background: linear-gradient(145deg,#e8ecea 0%,#dce5e7 100%); }
     .work-visual svg { width: 100%; height: auto; display: block; }
     .visual-label { position: absolute; left: 13px; bottom: 12px; border: 1px solid rgba(38,61,77,.15); border-radius: 3px; padding: 4px 8px; background: rgba(255,254,250,.91); color: var(--blue); font-size: .68rem; letter-spacing: .04em; }
     .alt-visual { padding: 14px; display: block; background: #eceff2; }
     .alt-visual a { display: block; width: 100%; }
     .alt-visual img { display: block; width: 100%; aspect-ratio: 1.75/1; object-fit: cover; object-position: center top; border: 1px solid #d7dfe6; border-radius: 5px; box-shadow: 0 10px 22px rgba(28,47,60,.11); }
     .alt-caption { display: flex; align-items: center; justify-content: space-between; gap: 9px; margin-top: 11px; color: #5d6c76; font-size: .73rem; }
+    .repo-note { margin-top: 8px; color: var(--muted); font-size: .72rem; line-height: 1.5; }
+    .contact address { margin-top: 15px; font-style: normal; color: #56636b; }
+    .skip-link { position: absolute; left: 12px; top: -60px; z-index: 30; padding: 8px 12px; background: var(--surface); border-radius: 4px; }
+    .skip-link:focus { top: 12px; }
     .coursework { background: #f0efe8; }
     .course-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
     .course-card { position: relative; min-height: 192px; padding: 23px 24px 22px; border: 1px solid #d9dcd3; border-radius: 5px; background: var(--surface); overflow: hidden; }
-    .course-card:after { content: attr(data-number); position: absolute; right: 16px; top: 4px; color: #edf0e9; font: 700 4.8rem/1 Georgia,serif; pointer-events: none; }
     .course-card h3 { position: relative; margin-bottom: 10px; font: 700 1.3rem/1.2 Georgia,serif; letter-spacing: -.025em; }
     .course-card p { position: relative; margin: 0 0 12px; color: var(--muted); font-size: .89rem; }
     .course-list { color: var(--blue); font-size: .78rem; font-weight: 700; line-height: 1.8; }
@@ -102,12 +108,6 @@
     .leadership .tag { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.2); color: #e3e9e5; }
     .leadership-art { width: 100%; max-width: 410px; justify-self: center; }
     .lead-facts { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; margin-top: 22px; }
-    .ascent-details { margin-top: 28px; padding-top: 24px; border-top: 1px solid rgba(235,241,232,.16); }
-    .ascent-details-title { margin: 0 0 13px; color: #f7f5ef; font-size: .76rem; font-weight: 800; text-transform: uppercase; letter-spacing: .14em; }
-    .ascent-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 9px; }
-    .ascent-chip { padding: 12px 13px; border: 1px solid rgba(235,241,232,.17); border-radius: 5px; background: rgba(255,255,255,.04); }
-    .ascent-chip strong { display: block; color: #fffdf7; font-size: .82rem; margin-bottom: 3px; }
-    .ascent-chip span { display: block; color: #cbd7da; font-size: .72rem; line-height: 1.45; }
     .ascent-note { margin-top: 15px; color: #bfcdd1; font-size: .76rem; line-height: 1.65; }
     .lead-fact { padding: 12px 14px; border-left: 2px solid #d78b6c; background: rgba(255,255,255,.055); }
     .lead-fact strong { display: block; color: #fffaf1; font-size: .86rem; }
@@ -125,6 +125,8 @@
     footer { border-top: 1px solid var(--line); padding: 18px 0 24px; color: var(--quiet); font-size: .78rem; }
     .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
     @media (max-width: 800px) {
+      html { scroll-padding-top: 12px; }
+      .site-header { position: static; }
       .wrap { width: min(var(--max), calc(100% - 34px)); }
       .nav { align-items: flex-start; padding: 13px 0; flex-direction: column; gap: 11px; }
       .nav-links { gap: 13px 17px; }
@@ -160,6 +162,7 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="#home" aria-label="Pradyun Srivastava, home"><span class="brand-mark">PS</span><span>Pradyun Srivastava</span></a>
@@ -174,23 +177,23 @@
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="home" style="border-top:0">
+  <main id="main">
+    <section class="hero" id="home">
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow">Computer Engineering · University of Alberta</p>
           <h1>Pradyun <span class="surname">Srivastava.</span></h1>
-          <p class="role-line">Software development · Full-stack applications · Embedded systems</p>
-          <p class="intro">I’m a Computer Engineering student who enjoys building things across the software and hardware boundary. I’ve worked on full-stack web applications, AI-enabled product features, interactive 3D experiences, and power-system development through AlbertaSat.</p>
-          <p class="location">Based in Edmonton, Alberta · Interested in software engineering, full-stack, and embedded systems opportunities.</p>
+          <p class="role-line">Full-stack software · 3D simulation · Embedded & electronics</p>
+          <p class="intro">I’m a Computer Engineering student at the University of Alberta who builds across the software and hardware boundary. My work spans full-stack applications, AI-enabled product features, an interactive 3D circuit simulator, FPGA development, and power-system design with AlbertaSat.</p>
+          <p class="location">Based in Edmonton, Alberta · Interested in software engineering, embedded systems, and electronics opportunities.</p>
           <div class="hero-links">
             <a class="button" href="./Pradyun_Srivastava_Resume.pdf" target="_blank" rel="noopener">View résumé PDF <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="#work">Explore my work ↓</a>
             <a class="text-link" href="https://www.linkedin.com/in/pradyun-srivastava-4a49b736b/" target="_blank" rel="noopener">LinkedIn ↗</a>
           </div>
         </div>
-        <div class="hero-visual" aria-label="Illustration linking interface development, software logic, and hardware" role="img">
-          <svg class="hero-art" viewBox="0 0 520 425" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <div class="hero-visual">
+          <svg class="hero-art" viewBox="0 0 520 425" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration linking interface development, software logic, and hardware">
             <defs>
               <pattern id="hero-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#cbd3c8" stroke-width=".7"/></pattern>
               <linearGradient id="hero-block" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9fbf5"/><stop offset="1" stop-color="#cddacf"/></linearGradient>
@@ -225,21 +228,21 @@
     <section id="work">
       <div class="wrap">
         <div class="section-head">
-          <div><p class="section-label">01 / Selected work</p><h2>Projects I’ve helped bring to life.</h2></div>
-          <p class="section-intro">A mix of product development, web applications, and engineering work. I’ve focused on my own contributions and the parts I can explain in detail.</p>
+          <div><p class="section-label">01 / Selected work</p><h2>Projects I’ve built and contributed to.</h2></div>
+          <p class="section-intro">Product development, full-stack applications, circuit simulation, and digital hardware. Each project highlights the systems I built and the engineering decisions behind them.</p>
         </div>
         <div class="work-list">
           <article class="work-card">
             <div class="work-copy">
               <span class="work-num">01 — PRODUCT DEVELOPMENT</span>
               <div class="work-title-row"><h3>Real-Time 3D Kitchen Configurator</h3></div>
-              <div class="work-meta">Apex Modular Construction · Software Engineer Intern · Summer 2026</div>
-              <p><strong>What it does.</strong> An interactive application for configuring kitchen layouts with real catalog products and custom options.</p>
-              <p><strong>My contribution.</strong> Built the configurator using React Three Fiber and Three.js, integrating around 30 catalog products and customizations. Added Gemini AI commands so users could request changes in natural language, and developed validation and dynamic-pricing logic using dimensional and room constraints. I also fixed component-spacing issues in the 3D playground.</p>
-              <div class="tag-row"><span class="tag">React Three Fiber</span><span class="tag">Three.js</span><span class="tag">Gemini AI</span><span class="tag">Product logic</span></div>
+              <div class="work-meta">Apex Modular Construction · Software Engineer Intern · May–Aug. 2026</div>
+              <p><strong>What it does.</strong> An interactive application for configuring kitchen layouts with catalog products, room-specific constraints, and dynamic pricing.</p>
+              <p><strong>My contribution.</strong> Built the configurator using React Three Fiber and Three.js, integrating approximately 130 catalog products. Added Gemini-powered natural-language commands that generate configuration instructions, validated structured responses before applying changes to React-managed state, and developed custom TypeScript filtering against room dimensions, ceiling height, wall openings, and layout constraints. Implemented dynamic pricing based on item dimensions and room complexity, and fixed 3D component-alignment issues.</p>
+              <div class="tag-row"><span class="tag">React Three Fiber</span><span class="tag">Three.js</span><span class="tag">TypeScript</span><span class="tag">Gemini</span><span class="tag">Product logic</span><span class="tag">130 catalog products</span></div>
             </div>
             <div class="work-visual apex">
-              <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" aria-label="Abstract isometric illustration of modular kitchen cabinets">
+              <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract isometric illustration of modular kitchen cabinets">
                 <defs><pattern id="apex-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#c7d2c7" stroke-width=".7"/></pattern></defs>
                 <rect width="460" height="300" fill="url(#apex-grid)"/>
                 <ellipse cx="229" cy="236" rx="165" ry="26" fill="#c6d3c8" opacity=".65"/>
@@ -266,18 +269,113 @@
             <div class="work-copy">
               <span class="work-num">02 — FULL-STACK WEB DEVELOPMENT</span>
               <div class="work-title-row"><h3>AltHire AI — Website, Career Page & Email ATS</h3></div>
-              <div class="work-meta">Full-Stack Engineer Intern · Summer 2025</div>
+              <div class="work-meta">Frontend & Platform Developer · May–Aug. 2025</div>
               <p><strong>What it does.</strong> A careers and application workflow that lets candidates explore openings, submit resumes, and send structured application details to a hiring inbox.</p>
-              <p><strong>My contribution.</strong> Built and redesigned website and career-page interfaces with React and Tailwind CSS; the career page attracted 50+ applicants. I also developed the full-stack career application flow using Next.js, FastAPI, SQLModel, and SQLite, including resume uploads, form validation, structured candidate data, and email-based submission. Alongside product development, I tested AI-generated interview assessments, helped users troubleshoot the platform, and wrote 10+ technical articles.</p>
-              <div class="tag-row"><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">Next.js</span><span class="tag">FastAPI</span><span class="tag">SQLModel</span><span class="tag">SQLite</span><span class="tag">REST APIs</span><span class="tag">Email ATS</span><span class="tag">Git / GitHub</span><span class="tag">AI output testing</span></div>
-              <div class="work-links"><a href="https://github.com/PradyunME/Career-Page-ATS-System" target="_blank" rel="noopener noreferrer">View Career Page + Email ATS source on GitHub ↗</a><a href="https://althire.ai/careers" target="_blank" rel="noopener noreferrer">View AltHire’s live careers page ↗</a><a href="https://althire.ai" target="_blank" rel="noopener noreferrer">Visit AltHire AI ↗</a></div>
+              <p><strong>My contribution.</strong> Developed the full-stack career page and email-based applicant tracking system using Next.js, FastAPI, SQLModel, and SQLite. Built React and Tailwind CSS interfaces for the landing and careers pages, integrating REST APIs, resume uploads, form validation, and structured candidate-data processing. I also evaluated LLM-generated interview assessments through edge-case and qualitative error analysis, recommended prompt and workflow improvements, and helped platform users troubleshoot application issues.</p>
+              <div class="tag-row"><span class="tag">React</span><span class="tag">Tailwind CSS</span><span class="tag">Next.js</span><span class="tag">FastAPI</span><span class="tag">SQLModel</span><span class="tag">SQLite</span><span class="tag">REST APIs</span><span class="tag">LLM evaluation</span></div>
+              <div class="work-links"><a href="https://github.com/PradyunME/Career-Page-ATS-System" target="_blank" rel="noopener">View Career Page + Email ATS source on GitHub ↗</a><a href="https://althire.ai/careers" target="_blank" rel="noopener">View AltHire’s live careers page ↗</a><a href="https://althire.ai" target="_blank" rel="noopener">Visit AltHire AI ↗</a></div>
             </div>
             <div class="work-visual alt-visual">
-              <a href="https://althire.ai/careers" target="_blank" rel="noopener noreferrer" aria-label="Open AltHire's live careers page">
+              <a href="https://althire.ai/careers" target="_blank" rel="noopener" aria-label="Open AltHire's live careers page">
                 <img src="./assets/althire-career-page.png" alt="Career-page interface preview from the AltHire website project files" loading="lazy" />
               </a>
               <div class="alt-caption"><span>Career-page interface preview</span><span>Click image to visit ↗</span></div>
               <div class="repo-note">The GitHub repository contains the standalone career-page and email ATS showcase. Email delivery requires local SMTP configuration.</div>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-copy">
+              <span class="work-num">03 — SOFTWARE & ELECTRICAL SIMULATION</span>
+              <div class="work-title-row"><h3>3D Circuit & PCB Simulation Platform</h3></div>
+              <div class="work-meta">Independent Engineering Project · September 2026</div>
+              <p><strong>What it does.</strong> A browser-based 3D breadboard lab for placing components, connecting electrical nodes, and solving DC circuits, paired with high-altitude PCB breakdown and electric-field analysis tools.</p>
+              <p><strong>My contribution.</strong> Built the interactive breadboard with React Three Fiber and Three.js, including component geometry, placement, grounding, and virtual multimeter measurements. Implemented electrical connectivity with Union-Find and a DC Modified Nodal Analysis solver using Gauss-Jordan elimination with partial pivoting to calculate node voltages, branch currents, and power. Developed a PCB breakdown model using Paschen’s law and the US Standard Atmosphere 1976, alongside a one-dimensional finite-difference Laplace solver using the Thomas algorithm and comparisons against analytical voltage and electric-field solutions.</p>
+              <div class="tag-row"><span class="tag">TypeScript</span><span class="tag">React Three Fiber</span><span class="tag">Three.js</span><span class="tag">Union-Find</span><span class="tag">MNA</span><span class="tag">Paschen’s law</span><span class="tag">Thomas algorithm</span></div>
+              <div class="work-links"><a href="https://github.com/PradyunME/3D-PCB-App/tree/main/circuit-breadboard-sim" target="_blank" rel="noopener">View project source on GitHub ↗</a></div>
+            </div>
+            <div class="work-visual circuit">
+              <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustrative 3D breadboard circuit with connected components and a virtual multimeter">
+                <defs>
+                  <pattern id="breadboard-holes" width="18" height="18" patternUnits="userSpaceOnUse">
+                    <circle cx="4" cy="4" r="2.1" fill="#9aa9a2"/>
+                    <circle cx="13" cy="4" r="2.1" fill="#9aa9a2"/>
+                  </pattern>
+                  <linearGradient id="board-face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#dbe4d9"/></linearGradient>
+                </defs>
+                <rect width="460" height="300" fill="#edf0e8"/>
+                <text x="23" y="27" fill="#273f55" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">BREADBOARD LAB / DC CIRCUIT</text>
+                <rect x="28" y="53" width="285" height="194" rx="12" fill="#c9d5ca" opacity=".55"/>
+                <rect x="23" y="47" width="285" height="194" rx="12" fill="url(#board-face)" stroke="#7d9388" stroke-width="1.7"/>
+                <rect x="38" y="62" width="255" height="164" rx="5" fill="url(#breadboard-holes)"/>
+                <path d="M38 112H293M38 176H293" stroke="#bd5538" stroke-width="2" opacity=".75"/>
+                <path d="M38 120H293M38 184H293" stroke="#6f8790" stroke-width="1.3" stroke-dasharray="4 5"/>
+                <path d="M94 101C122 66 156 68 185 101" fill="none" stroke="#bd5538" stroke-width="4" stroke-linecap="round"/>
+                <path d="M94 101C122 144 157 144 185 101" fill="none" stroke="#547d8c" stroke-width="4" stroke-linecap="round"/>
+                <g stroke="#273f55" stroke-width="1.2">
+                  <path d="M160 101L160 88M221 101L221 88" stroke="#788980" stroke-width="3"/>
+                  <rect x="160" y="77" width="61" height="22" rx="8" fill="#d7b98b"/>
+                  <path d="M174 78V98M185 78V98M197 78V98" stroke="#7f5738" stroke-width="3"/>
+                </g>
+                <g fill="#bd5538"><circle cx="94" cy="101" r="4"/><circle cx="185" cy="101" r="4"/></g>
+                <g fill="#547d8c"><circle cx="94" cy="176" r="4"/><circle cx="221" cy="176" r="4"/></g>
+                <rect x="330" y="67" width="108" height="153" rx="8" fill="#273f55"/>
+                <rect x="341" y="82" width="86" height="49" rx="4" fill="#e4ede2"/>
+                <text x="384" y="98" text-anchor="middle" fill="#657a6c" font-family="Arial,sans-serif" font-size="8" font-weight="700" letter-spacing="1">VIRTUAL METER</text>
+                <text x="384" y="120" text-anchor="middle" fill="#273f55" font-family="monospace" font-size="17" font-weight="700">V / A / W</text>
+                <path d="M350 154H418M350 167H410M350 180H415" stroke="#9eafb2" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+                <circle cx="354" cy="199" r="5" fill="#bd5538"/><circle cx="372" cy="199" r="5" fill="#e8e3cf"/>
+                <text x="23" y="272" fill="#52645f" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.1">COMPONENT PLACEMENT · CONNECTIVITY · DC ANALYSIS</text>
+              </svg>
+              <span class="visual-label">Circuit interface · illustrative view</span>
+            </div>
+          </article>
+
+          <article class="work-card">
+            <div class="work-copy">
+              <span class="work-num">04 — DIGITAL DESIGN & FPGA</span>
+              <div class="work-title-row"><h3>Intersection Signal Simulator</h3></div>
+              <div class="work-meta">Digital Logic Project · January 2024</div>
+              <p><strong>What it does.</strong> An FPGA-based traffic signal controller that sequences an intersection’s lights through timed states.</p>
+              <p><strong>My contribution.</strong> Designed a Moore finite-state machine in VHDL to control traffic-light sequencing, timing, and state transitions. Implemented the design on a Zybo-Z7 FPGA using Vivado, then applied hardware-level and assembly-level debugging to verify state transitions and system behaviour.</p>
+              <div class="tag-row"><span class="tag">VHDL</span><span class="tag">Zybo-Z7</span><span class="tag">FPGA</span><span class="tag">Vivado</span><span class="tag">Moore FSM</span><span class="tag">Hardware debugging</span></div>
+            </div>
+            <div class="work-visual intersection">
+              <svg viewBox="0 0 460 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of a traffic intersection controlled by digital logic and FPGA">
+                <rect width="460" height="300" fill="#e8ecea"/>
+                <text x="22" y="26" fill="#273f55" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.4">VHDL / FPGA TRAFFIC CONTROLLER</text>
+                <rect x="0" y="111" width="460" height="98" fill="#65737a"/>
+                <rect x="180" y="40" width="100" height="260" fill="#65737a"/>
+                <g stroke="#f2eee0" stroke-width="3" stroke-dasharray="13 12" opacity=".85">
+                  <path d="M0 160H460M230 40V300"/>
+                </g>
+                <g fill="#d8e0d7">
+                  <rect x="16" y="72" width="102" height="24" rx="3"/>
+                  <rect x="342" y="224" width="102" height="24" rx="3"/>
+                </g>
+                <g transform="translate(61 104)">
+                  <rect x="0" y="0" width="37" height="99" rx="8" fill="#243c4b" stroke="#f6f2e8" stroke-width="2"/>
+                  <circle cx="18.5" cy="20" r="10" fill="#bd5538"/>
+                  <circle cx="18.5" cy="50" r="10" fill="#b6a15a"/>
+                  <circle cx="18.5" cy="80" r="10" fill="#688d75"/>
+                </g>
+                <g transform="translate(363 98)">
+                  <rect x="0" y="0" width="37" height="99" rx="8" fill="#243c4b" stroke="#f6f2e8" stroke-width="2"/>
+                  <circle cx="18.5" cy="20" r="10" fill="#8a9d91"/>
+                  <circle cx="18.5" cy="50" r="10" fill="#b6a15a"/>
+                  <circle cx="18.5" cy="80" r="10" fill="#bd5538"/>
+                </g>
+                <rect x="173" y="115" width="114" height="87" rx="7" fill="#f9f7ef" stroke="#273f55" stroke-width="1.7"/>
+                <rect x="188" y="132" width="84" height="37" rx="4" fill="#dce6dc" stroke="#91a297"/>
+                <text x="230" y="147" text-anchor="middle" fill="#273f55" font-family="Arial,sans-serif" font-size="8" font-weight="700">ZYBO-Z7</text>
+                <text x="230" y="159" text-anchor="middle" fill="#5d7268" font-family="Arial,sans-serif" font-size="8">FPGA / FSM</text>
+                <path d="M173 157H98M287 157H363" stroke="#bd5538" stroke-width="2" stroke-dasharray="4 4"/>
+                <g fill="#273f55" font-family="Arial,sans-serif" font-size="8" font-weight="700">
+                  <text x="230" y="187" text-anchor="middle">STATE CONTROL</text>
+                  <text x="22" y="283" letter-spacing="1">TIMED STATES · SIGNAL SEQUENCING · VHDL</text>
+                </g>
+              </svg>
+              <span class="visual-label">FSM and FPGA concept · illustrative view</span>
             </div>
           </article>
         </div>
@@ -291,22 +389,22 @@
           <p class="section-intro">My Computer Engineering coursework gives me a foundation across software, computer systems, data, and electronics. These are the concepts I’m learning and applying in projects.</p>
         </div>
         <div class="course-grid">
-          <article class="course-card" data-number="01">
+          <article class="course-card">
             <h3>Software & algorithms</h3>
-            <p>Data Structures & Algorithms</p>
-            <div class="course-list">Programming · Algorithmic problem-solving · Data structures</div>
+            <p>Data Structures & Algorithms · Operating Systems</p>
+            <div class="course-list">Programming · Algorithmic problem-solving · System fundamentals</div>
           </article>
-          <article class="course-card" data-number="02">
+          <article class="course-card">
             <h3>Systems & architecture</h3>
-            <p>Operating Systems · Computer Architecture · Data Networks</p>
+            <p>Computer Architecture · Data Networks</p>
             <div class="course-list">System behavior · Architecture fundamentals · Networking concepts</div>
           </article>
-          <article class="course-card" data-number="03">
+          <article class="course-card">
             <h3>Data & intelligent systems</h3>
             <p>Databases · Machine Learning</p>
             <div class="course-list">SQL · Relational data · Introductory machine-learning concepts</div>
           </article>
-          <article class="course-card" data-number="04">
+          <article class="course-card">
             <h3>Digital & electronic systems</h3>
             <p>Digital Logic · Electronic Hardware Design · Circuit Analysis · Signals & Systems</p>
             <div class="course-list">VHDL · Finite-state machines · Circuit analysis · Schematics and hardware concepts</div>
@@ -320,29 +418,18 @@
         <div>
           <p class="section-label">03 / Leadership & engineering</p>
           <h2>AlbertaSat ASCENT — Power Team Lead.</h2>
-          <p class="lead-intro">I lead the Power Team for ASCENT, AlbertaSat’s high-altitude balloon mission, as part of an interdisciplinary team of around 20 members. The power subsystem has to provide, regulate, monitor, and distribute electrical power across the onboard computer, tracking, communications, sensors, and scientific payload.</p>
-          <p class="lead-intro">My current work is focused on power-distribution PCB design, voltage regulation, overcurrent protection, and embedded power monitoring. I’m designing for a mission environment that can reach about −60°C and 1.2 kPa, while keeping the system reliable through changing operational loads.</p>
-          <div class="tag-row"><span class="tag">Altium</span><span class="tag">LTSpice</span><span class="tag">STM32</span><span class="tag">Arduino</span><span class="tag">Embedded C/C++</span></div>
+          <p class="lead-intro">I lead the Power Team within a 20-member interdisciplinary engineering project for AlbertaSat’s ASCENT high-altitude balloon mission. The team contributes to the electrical power architecture supporting the mission’s onboard subsystems.</p>
+          <p class="lead-intro">My current work includes designing power-distribution PCB architecture in Altium, incorporating voltage-regulation stages and overcurrent protection, and designing an STM32-based power-monitoring system using voltage dividers and current-sense circuits. The design targets operating conditions of approximately −60°C and 1.2 kPa.</p>
+          <div class="tag-row"><span class="tag">STM32</span><span class="tag">Altium</span><span class="tag">PCB Design</span><span class="tag">LTspice</span><span class="tag">Power Architecture</span></div>
           <div class="lead-facts">
-            <div class="lead-fact"><strong>Power architecture</strong><span>Regulation, distribution & protection</span></div>
-            <div class="lead-fact"><strong>Health monitoring</strong><span>Battery voltage, current & consumption</span></div>
-            <div class="lead-fact"><strong>Embedded systems</strong><span>Autonomous modes & sensor logging</span></div>
-            <div class="lead-fact"><strong>Design constraints</strong><span>Low temperature & low pressure</span></div>
+            <div class="lead-fact"><strong>Power distribution</strong><span>PCB architecture and voltage regulation</span></div>
+            <div class="lead-fact"><strong>Protection</strong><span>Overcurrent protection for onboard subsystems</span></div>
+            <div class="lead-fact"><strong>Power monitoring</strong><span>STM32 design, voltage dividers, current sensing</span></div>
+            <div class="lead-fact"><strong>Design environment</strong><span>Approximately −60°C and 1.2 kPa</span></div>
           </div>
-          <div class="ascent-details">
-            <p class="ascent-details-title">System architecture · components currently selected or under study</p>
-            <div class="ascent-grid">
-              <div class="ascent-chip"><strong>PYNQ-Z1</strong><span>On-board computer</span></div>
-              <div class="ascent-chip"><strong>SAM-M8Q GPS</strong><span>Balloon tracking</span></div>
-              <div class="ascent-chip"><strong>BNO085</strong><span>Orientation / IMU</span></div>
-              <div class="ascent-chip"><strong>DS3231</strong><span>Timing / synchronization</span></div>
-              <div class="ascent-chip"><strong>BME280</strong><span>Temperature / pressure / humidity</span></div>
-              <div class="ascent-chip"><strong>LoRa</strong><span>Balloon-to-ground communications</span></div>
-            </div>
-            <p class="ascent-note">ASCENT is still in development, so this section intentionally separates the system architecture from hardware I have personally built or tested.</p>
-          </div>
+          <p class="ascent-note">The power-distribution PCB and STM32 monitoring system are currently in the design stage.</p>
         </div>
-        <svg class="leadership-art" viewBox="0 0 400 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of the ASCENT balloon power architecture">
+        <svg class="leadership-art" viewBox="0 0 400 390" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Conceptual diagram of the ASCENT balloon power architecture">
           <defs><pattern id="ascent-grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#668093" stroke-width=".7"/></pattern></defs>
           <rect x="5" y="5" width="390" height="380" rx="8" fill="#2c4a62" stroke="#6e8793"/>
           <rect x="5" y="5" width="390" height="380" rx="8" fill="url(#ascent-grid)"/>
@@ -363,7 +450,7 @@
             <text x="84" y="314" text-anchor="middle" font-size="8">REGULATE · PROTECT</text>
             <text x="316" y="296" text-anchor="middle" font-size="10" font-weight="700">PAYLOAD + AVIONICS</text>
             <text x="316" y="314" text-anchor="middle" font-size="8">MONITOR · DISTRIBUTE</text>
-            <text x="200" y="360" text-anchor="middle" fill="#e9b19a" font-size="11" font-weight="700" letter-spacing="1.2">ASCENT / SYSTEM ARCHITECTURE</text>
+            <text x="200" y="360" text-anchor="middle" fill="#e9b19a" font-size="11" font-weight="700" letter-spacing="1.2">ASCENT / POWER ARCHITECTURE CONCEPT</text>
           </g>
         </svg>
       </div>
@@ -373,8 +460,9 @@
       <div class="wrap about-grid">
         <div><p class="section-label">04 / A little about me</p><h2>Still learning, building, and figuring out how the pieces fit together.</h2></div>
         <div class="about-copy">
-          <p>I study Computer Engineering at the University of Alberta, and I’m interested in work where software, product design, and physical systems meet. My experience has ranged from building website features and APIs to developing a 3D configurator and contributing to electrical systems for a balloon mission.</p>
-          <p>I enjoy learning how something works, finding the part that needs improving, and building a solution I can test and explain. I’m looking for opportunities to keep developing as an engineer, learn from strong teams, and contribute to real products.</p>
+          <p>I study Computer Engineering at the University of Alberta (expected 2028). My experience includes full-stack product development at Apex Modular Construction and AltHire AI, an independent 3D circuit-simulation platform, FPGA development, and power-system design with AlbertaSat.</p>
+          <p>I enjoy taking technical problems from requirements through implementation, validating results, and debugging across software and hardware. I’m interested in building reliable products, understanding how systems work end to end, and contributing to teams that value ownership and continuous learning.</p>
+          <div class="tag-row"><span class="tag">C / C++</span><span class="tag">Python</span><span class="tag">Java</span><span class="tag">JavaScript / TypeScript</span><span class="tag">SQL</span><span class="tag">React</span><span class="tag">FastAPI</span><span class="tag">VHDL</span><span class="tag">STM32</span><span class="tag">Altium</span><span class="tag">LTspice</span><span class="tag">Git</span></div>
           <div class="about-detail"><span>University of Alberta</span><span>B.Eng. Computer Engineering · Class of 2028</span></div>
         </div>
       </div>
@@ -386,8 +474,7 @@
           <p class="section-label">05 / Contact</p>
           <h2>Let’s Connect.</h2>
           <p>For internship opportunities, project questions, or a conversation about software and computer engineering, feel free to get in touch.</p>
-          <p>Email: pradyun@ualberta.ca</p>
-          <p>Phone: (780)-695-3627</p>
+          <address>Email: <a href="mailto:pradyun@ualberta.ca">pradyun@ualberta.ca</a><br />Phone: <a href="tel:+17806953627">(780) 695-3627</a></address>
         </div>
         <div class="contact-links">
           <a href="https://www.linkedin.com/in/pradyun-srivastava-4a49b736b/" target="_blank" rel="noopener">LinkedIn ↗</a>
